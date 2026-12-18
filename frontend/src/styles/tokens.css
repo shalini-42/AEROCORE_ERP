@@ -1,0 +1,121 @@
+
+/* =========================================
+   AEROCORE ERP — DESIGN TOKENS
+   Premium Aerospace Enterprise Theme
+========================================= */
+
+:root {
+  /* Brand Colors */
+  --ac-navy-950: #10243a;
+  --ac-navy-900: #142b45;
+  --ac-navy-800: #1b3b5c;
+  --ac-blue-700: #245b8f;
+  --ac-blue-600: #3478b9;
+  --ac-blue-500: #438fd0;
+  --ac-blue-100: #e5f0fa;
+  --ac-blue-50: #f2f7fc;
+
+  /* Backgrounds */
+  --ac-bg-main: #f3f6fa;
+  --ac-bg-card: #ffffff;
+  --ac-bg-soft: #f7f9fc;
+  --ac-bg-hover: #edf3f9;
+  --ac-bg-sidebar: #142b45;
+  --ac-bg-header: #ffffff;
+
+  /* Text */
+  --ac-text-primary: #233247;
+  --ac-text-secondary: #65758b;
+  --ac-text-muted: #8b98a9;
+  --ac-text-inverse: #ffffff;
+
+  /* Borders */
+  --ac-border: #e0e7ef;
+  --ac-border-strong: #cbd6e2;
+  --ac-border-focus: #438fd0;
+
+  /* Status Colors */
+  --ac-success: #15966a;
+  --ac-success-bg: #e7f6ef;
+
+  --ac-warning: #d68b16;
+  --ac-warning-bg: #fff5df;
+
+  --ac-danger: #d74747;
+  --ac-danger-bg: #fff0f0;
+
+  --ac-info: #3478b9;
+  --ac-info-bg: #eaf3fc;
+
+  --ac-purple: #7956b5;
+  --ac-purple-bg: #f2edfa;
+
+  --ac-neutral: #718096;
+  --ac-neutral-bg: #eef1f5;
+
+  /* Typography */
+  --ac-font-family: "Inter", "Segoe UI", Arial, sans-serif;
+
+  --ac-font-xs: 11px;
+  --ac-font-sm: 12px;
+  --ac-font-base: 13px;
+  --ac-font-md: 14px;
+  --ac-font-lg: 16px;
+  --ac-font-xl: 18px;
+  --ac-font-2xl: 22px;
+  --ac-font-3xl: 28px;
+  --ac-font-4xl: 34px;
+
+  /* Font Weights */
+  --ac-weight-regular: 400;
+  --ac-weight-medium: 500;
+  --ac-weight-semibold: 600;
+  --ac-weight-bold: 700;
+
+  /* Spacing */
+  --ac-space-1: 4px;
+  --ac-space-2: 8px;
+  --ac-space-3: 12px;
+  --ac-space-4: 16px;
+  --ac-space-5: 20px;
+  --ac-space-6: 24px;
+  --ac-space-8: 32px;
+  --ac-space-10: 40px;
+  --ac-space-12: 48px;
+
+  /* Border Radius */
+  --ac-radius-sm: 5px;
+  --ac-radius-md: 8px;
+  --ac-radius-lg: 12px;
+  --ac-radius-xl: 16px;
+  --ac-radius-2xl: 20px;
+  --ac-radius-full: 999px;
+
+  /* Shadows */
+  --ac-shadow-sm:
+    0 1px 3px rgba(16, 36, 58, 0.06);
+
+  --ac-shadow-md:
+    0 4px 12px rgba(16, 36, 58, 0.07);
+
+  --ac-shadow-lg:
+    0 10px 30px rgba(16, 36, 58, 0.10);
+
+  --ac-shadow-xl:
+    0 18px 50px rgba(16, 36, 58, 0.14);
+
+  /* Transitions */
+  --ac-transition-fast: 150ms ease;
+  --ac-transition-normal: 220ms ease;
+  --ac-transition-slow: 300ms ease;
+
+  /* Layout */
+  --ac-sidebar-width: 260px;
+  --ac-header-height: 72px;
+  --ac-content-max-width: 1800px;
+
+  /* Dialogs */
+  --ac-dialog-overlay: rgba(10, 25, 42, 0.55);
+  --ac-dialog-width: 480px;
+  --ac-dialog-z-index: 10000;
+}

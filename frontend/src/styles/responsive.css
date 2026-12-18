@@ -1,0 +1,149 @@
+
+/* =========================================
+   AEROCORE ERP — RESPONSIVE FOUNDATION
+   Desktop / Laptop / Tablet / Mobile
+========================================= */
+
+/* Large desktop: 1440px and above */
+@media (min-width: 1440px) {
+  .ac-page {
+    padding: 28px 32px;
+  }
+
+  .ac-page-title {
+    font-size: 26px;
+  }
+
+  .ac-card {
+    padding: 24px;
+  }
+}
+
+/* Laptop: 1024px – 1439px */
+@media (max-width: 1439px) {
+  .ac-page {
+    padding: 22px;
+  }
+}
+
+/* Tablet: 768px – 1023px */
+@media (max-width: 1023px) {
+  :root {
+    --ac-header-height: 64px;
+  }
+
+  .ac-page {
+    padding: 18px;
+  }
+
+  .ac-page-header {
+    flex-wrap: wrap;
+    align-items: center;
+  }
+
+  .ac-page-title {
+    font-size: 21px;
+  }
+
+  .ac-card {
+    padding: 17px;
+  }
+
+  .ac-table th,
+  .ac-table td {
+    padding: 11px 12px;
+  }
+}
+
+/* Mobile: 390px – 767px */
+@media (max-width: 767px) {
+  .ac-page {
+    padding: 14px;
+  }
+
+  .ac-page-header {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 14px;
+    margin-bottom: 18px;
+  }
+
+  .ac-page-title {
+    font-size: 20px;
+  }
+
+  .ac-page-description {
+    font-size: 12px;
+  }
+
+  .ac-card {
+    padding: 15px;
+    border-radius: var(--ac-radius-md);
+  }
+
+  .ac-btn {
+    min-height: 40px;
+    padding: 10px 13px;
+  }
+
+  .ac-page-actions {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    gap: 8px;
+  }
+
+  .ac-page-actions .ac-btn {
+    flex: 1 1 auto;
+  }
+
+  .ac-table-wrapper {
+    border-radius: var(--ac-radius-md);
+  }
+
+  .ac-table {
+    min-width: 650px;
+  }
+
+  .ac-form-grid {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+/* Small mobile: 320px – 389px */
+@media (max-width: 389px) {
+  .ac-page {
+    padding: 10px;
+  }
+
+  .ac-page-title {
+    font-size: 18px;
+  }
+
+  .ac-card {
+    padding: 12px;
+  }
+
+  .ac-btn {
+    font-size: 12px;
+    padding: 9px 10px;
+  }
+
+  .ac-input,
+  .ac-select,
+  .ac-textarea {
+    font-size: 13px;
+  }
+}
+
+/* Touch devices */
+@media (hover: none) and (pointer: coarse) {
+  .ac-btn {
+    min-height: 44px;
+  }
+
+  .ac-input,
+  .ac-select {
+    min-height: 44px;
+  }
+}

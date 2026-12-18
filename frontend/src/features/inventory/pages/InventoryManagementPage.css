@@ -1,0 +1,672 @@
+
+/* =========================================
+   AEROCORE ERP - INVENTORY MANAGEMENT
+   Scoped styles for InventoryManagementPage
+========================================= */
+
+.inventory-management-page {
+  --inv-primary: #2456a6;
+  --inv-primary-dark: #193f80;
+  --inv-text: #172b4d;
+  --inv-muted: #718096;
+  --inv-border: #e2e8f0;
+  --inv-surface: #ffffff;
+  --inv-background: #f3f6fb;
+  --inv-green: #16845b;
+  --inv-orange: #c47a16;
+  --inv-red: #c03945;
+  width: 100%;
+  min-width: 0;
+  padding: 28px;
+  color: var(--inv-text);
+  background: var(--inv-background);
+  border-radius: 16px;
+  font-family: inherit;
+}
+
+.inventory-management-page *,
+.inventory-management-page *::before,
+.inventory-management-page *::after {
+  box-sizing: border-box;
+}
+
+.inventory-management-page button,
+.inventory-management-page input,
+.inventory-management-page select,
+.inventory-management-page textarea {
+  font: inherit;
+}
+
+.inventory-management-page button {
+  cursor: pointer;
+}
+
+/* Header */
+
+.inventory-management-page .inv-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 26px;
+}
+
+.inventory-management-page .inv-eyebrow {
+  display: inline-block;
+  margin-bottom: 8px;
+  color: var(--inv-primary);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.inventory-management-page .inv-heading h1 {
+  margin: 0;
+  color: var(--inv-text);
+  font-size: clamp(24px, 3vw, 32px);
+  font-weight: 800;
+  letter-spacing: -0.8px;
+}
+
+.inventory-management-page .inv-heading p {
+  margin: 8px 0 0;
+  color: var(--inv-muted);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.inventory-management-page .inv-heading-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+/* Buttons */
+
+.inventory-management-page .inv-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 42px;
+  padding: 10px 16px;
+  border: 1px solid transparent;
+  border-radius: 9px;
+  font-size: 13px;
+  font-weight: 700;
+  transition: 0.2s ease;
+}
+
+.inventory-management-page .inv-btn-primary {
+  color: #ffffff;
+  background: var(--inv-primary);
+  border-color: var(--inv-primary);
+  box-shadow: 0 3px 8px rgba(36, 86, 166, 0.16);
+}
+
+.inventory-management-page .inv-btn-primary:hover {
+  background: var(--inv-primary-dark);
+  transform: translateY(-1px);
+}
+
+.inventory-management-page .inv-btn-light {
+  color: #34445c;
+  background: #ffffff;
+  border-color: var(--inv-border);
+}
+
+.inventory-management-page .inv-btn-light:hover {
+  background: #edf2f8;
+}
+
+.inventory-management-page .inv-action-btn {
+  padding: 7px 12px;
+  color: var(--inv-primary);
+  background: #edf4ff;
+  border: 1px solid #d7e5fb;
+  border-radius: 7px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.inventory-management-page .inv-action-btn:hover {
+  background: #dceaff;
+}
+
+/* Statistics */
+
+.inventory-management-page .inv-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.inventory-management-page .inv-stat-card {
+  min-width: 0;
+  padding: 20px;
+  background: var(--inv-surface);
+  border: 1px solid var(--inv-border);
+  border-radius: 13px;
+  box-shadow: 0 3px 12px rgba(25, 50, 90, 0.04);
+}
+
+.inventory-management-page .inv-stat-card span {
+  display: block;
+  margin-bottom: 10px;
+  color: var(--inv-muted);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.inventory-management-page .inv-stat-card strong {
+  display: block;
+  color: var(--inv-text);
+  font-size: 27px;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+/* Tabs */
+
+.inventory-management-page .inv-tabs {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 20px;
+  padding: 6px;
+  overflow-x: auto;
+  background: #e9eff8;
+  border-radius: 11px;
+}
+
+.inventory-management-page .inv-tabs button {
+  flex: 1 0 auto;
+  padding: 12px 16px;
+  color: #64748b;
+  background: transparent;
+  border: 0;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 700;
+  white-space: nowrap;
+  transition: 0.2s ease;
+}
+
+.inventory-management-page .inv-tabs button:hover {
+  color: var(--inv-primary);
+  background: rgba(255, 255, 255, 0.65);
+}
+
+.inventory-management-page .inv-tabs button.active {
+  color: var(--inv-primary);
+  background: #ffffff;
+  box-shadow: 0 2px 7px rgba(30, 55, 90, 0.09);
+}
+
+/* Panels */
+
+.inventory-management-page .inv-panel {
+  min-width: 0;
+  margin-bottom: 20px;
+  padding: 22px;
+  background: var(--inv-surface);
+  border: 1px solid var(--inv-border);
+  border-radius: 14px;
+  box-shadow: 0 3px 12px rgba(25, 50, 90, 0.035);
+}
+
+.inventory-management-page .inv-panel-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.inventory-management-page .inv-panel-heading h2 {
+  margin: 0;
+  color: var(--inv-text);
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.inventory-management-page .inv-panel-heading p {
+  margin: 6px 0 0;
+  color: var(--inv-muted);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+/* Filters and search */
+
+.inventory-management-page .inv-filters {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 18px;
+  flex-wrap: wrap;
+}
+
+.inventory-management-page .inv-search {
+  position: relative;
+  flex: 1 1 240px;
+  min-width: 180px;
+}
+
+.inventory-management-page .inv-search input {
+  width: 100%;
+  min-height: 42px;
+  padding: 10px 14px;
+  color: var(--inv-text);
+  background: #ffffff;
+  border: 1px solid var(--inv-border);
+  border-radius: 9px;
+  outline: none;
+}
+
+.inventory-management-page .inv-search input:focus,
+.inventory-management-page input:focus,
+.inventory-management-page select:focus,
+.inventory-management-page textarea:focus {
+  border-color: #6d9ce0;
+  box-shadow: 0 0 0 3px rgba(36, 86, 166, 0.10);
+  outline: none;
+}
+
+.inventory-management-page .inv-filters select {
+  min-height: 42px;
+  min-width: 150px;
+  padding: 9px 12px;
+  color: var(--inv-text);
+  background: #ffffff;
+  border: 1px solid var(--inv-border);
+  border-radius: 9px;
+}
+
+/* Tables */
+
+.inventory-management-page .inv-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid var(--inv-border);
+  border-radius: 10px;
+}
+
+.inventory-management-page .inv-table {
+  width: 100%;
+  min-width: 760px;
+  border-collapse: collapse;
+  text-align: left;
+  background: #ffffff;
+}
+
+.inventory-management-page .inv-table th {
+  padding: 14px 13px;
+  color: #52647d;
+  background: #f1f5fb;
+  border-bottom: 1px solid var(--inv-border);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.inventory-management-page .inv-table td {
+  padding: 14px 13px;
+  color: #42536b;
+  border-bottom: 1px solid #edf1f6;
+  font-size: 13px;
+  vertical-align: middle;
+}
+
+.inventory-management-page .inv-table tbody tr:hover {
+  background: #f8faff;
+}
+
+.inventory-management-page .inv-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.inventory-management-page .inv-table td strong {
+  color: var(--inv-text);
+  font-weight: 750;
+}
+
+.inventory-management-page .inv-table td small {
+  display: block;
+  margin-top: 4px;
+  color: var(--inv-muted);
+  font-size: 11px;
+}
+
+.inventory-management-page .inv-empty {
+  padding: 32px 16px !important;
+  color: var(--inv-muted) !important;
+  text-align: center;
+}
+
+/* Status badges */
+
+.inventory-management-page .inv-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.inventory-management-page .inv-badge-available,
+.inventory-management-page .inv-badge-checked,
+.inventory-management-page .inv-badge-reserved,
+.inventory-management-page .inv-badge-submitted,
+.inventory-management-page .inv-badge-issued {
+  color: #13744e;
+  background: #e2f5eb;
+}
+
+.inventory-management-page .inv-badge-low-stock,
+.inventory-management-page .inv-badge-shortage,
+.inventory-management-page .inv-badge-pending {
+  color: #a36512;
+  background: #fff1d8;
+}
+
+.inventory-management-page .inv-badge-out-of-stock,
+.inventory-management-page .inv-badge-draft,
+.inventory-management-page .inv-badge-rejected {
+  color: #b33d49;
+  background: #fde9eb;
+}
+
+/* Notes and alerts */
+
+.inventory-management-page .inv-rule-note {
+  margin: 14px 0;
+  padding: 13px 15px;
+  color: #34547d;
+  background: #edf5ff;
+  border: 1px solid #d5e6fc;
+  border-radius: 9px;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.inventory-management-page .inv-summary-row {
+  display: flex;
+  gap: 12px;
+  margin: 14px 0;
+  flex-wrap: wrap;
+}
+
+.inventory-management-page .inv-summary-row > * {
+  flex: 1 1 130px;
+  min-width: 0;
+  padding: 12px 14px;
+  background: #f3f6fb;
+  border: 1px solid var(--inv-border);
+  border-radius: 9px;
+}
+
+.inventory-management-page .inv-shortage {
+  color: var(--inv-red) !important;
+  font-weight: 800;
+}
+
+.inventory-management-page .inv-action-notice {
+  margin: 14px 0;
+  padding: 14px 16px;
+  color: #176747;
+  background: #e9f7ef;
+  border: 1px solid #ccebd9;
+  border-radius: 9px;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.inventory-management-page .inv-action-notice.inv-warning {
+  color: #945d13;
+  background: #fff5e3;
+  border-color: #f5dfb5;
+}
+
+/* Modal */
+
+.inventory-management-page .inv-modal-backdrop {
+  position: fixed;
+  z-index: 1000;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  overflow-y: auto;
+  background: rgba(15, 28, 48, 0.58);
+  backdrop-filter: blur(4px);
+}
+
+.inventory-management-page .inv-modal {
+  width: min(100%, 720px);
+  max-height: calc(100vh - 40px);
+  overflow-y: auto;
+  background: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  border-radius: 16px;
+  box-shadow: 0 24px 70px rgba(10, 25, 50, 0.25);
+}
+
+.inventory-management-page .inv-modal-wide {
+  width: min(100%, 1050px);
+}
+
+.inventory-management-page .inv-modal-heading {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 20px 24px;
+  background: #ffffff;
+  border-bottom: 1px solid var(--inv-border);
+}
+
+.inventory-management-page .inv-modal-heading h2 {
+  margin: 0;
+  color: var(--inv-text);
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.inventory-management-page .inv-close-btn {
+  display: grid;
+  width: 36px;
+  height: 36px;
+  flex: 0 0 auto;
+  place-items: center;
+  color: #64748b;
+  background: #f1f4f8;
+  border: 0;
+  border-radius: 8px;
+}
+
+.inventory-management-page .inv-close-btn:hover {
+  color: #b33d49;
+  background: #fde9eb;
+}
+
+.inventory-management-page .inv-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  padding: 22px 24px;
+}
+
+.inventory-management-page .inv-form-grid label {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  color: #42536b;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.inventory-management-page .inv-form-grid .inv-full {
+  grid-column: 1 / -1;
+}
+
+.inventory-management-page .inv-form-grid input,
+.inventory-management-page .inv-form-grid select,
+.inventory-management-page .inv-form-grid textarea {
+  width: 100%;
+  min-height: 42px;
+  padding: 10px 12px;
+  color: var(--inv-text);
+  background: #ffffff;
+  border: 1px solid var(--inv-border);
+  border-radius: 8px;
+  font-size: 13px;
+}
+
+.inventory-management-page .inv-form-grid textarea {
+  min-height: 90px;
+  resize: vertical;
+}
+
+.inventory-management-page .inv-source-preview {
+  margin: 0 24px 18px;
+  padding: 14px;
+  background: #f3f6fb;
+  border: 1px solid var(--inv-border);
+  border-radius: 9px;
+}
+
+.inventory-management-page .inv-modal-actions {
+  position: sticky;
+  bottom: 0;
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  padding: 16px 24px;
+  background: #ffffff;
+  border-top: 1px solid var(--inv-border);
+}
+
+/* General text and icons */
+
+.inventory-management-page .inv-muted {
+  color: var(--inv-muted);
+}
+
+.inventory-management-page svg {
+  flex-shrink: 0;
+}
+
+/* Responsive */
+
+@media (max-width: 1050px) {
+  .inventory-management-page .inv-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 700px) {
+  .inventory-management-page {
+    padding: 16px;
+    border-radius: 10px;
+  }
+
+  .inventory-management-page .inv-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .inventory-management-page .inv-heading-actions {
+    width: 100%;
+  }
+
+  .inventory-management-page .inv-heading-actions .inv-btn {
+    flex: 1;
+  }
+
+  .inventory-management-page .inv-stats {
+    gap: 10px;
+  }
+
+  .inventory-management-page .inv-stat-card {
+    padding: 15px;
+  }
+
+  .inventory-management-page .inv-stat-card strong {
+    font-size: 23px;
+  }
+
+  .inventory-management-page .inv-tabs {
+    margin-right: -4px;
+  }
+
+  .inventory-management-page .inv-tabs button {
+    padding: 11px 13px;
+  }
+
+  .inventory-management-page .inv-panel {
+    padding: 15px;
+  }
+
+  .inventory-management-page .inv-panel-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .inventory-management-page .inv-filters {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .inventory-management-page .inv-search,
+  .inventory-management-page .inv-filters select {
+    width: 100%;
+  }
+
+  .inventory-management-page .inv-modal-backdrop {
+    align-items: flex-start;
+    padding: 10px;
+  }
+
+  .inventory-management-page .inv-modal {
+    max-height: calc(100vh - 20px);
+  }
+
+  .inventory-management-page .inv-form-grid {
+    grid-template-columns: 1fr;
+    padding: 16px;
+  }
+
+  .inventory-management-page .inv-form-grid .inv-full {
+    grid-column: auto;
+  }
+
+  .inventory-management-page .inv-modal-heading {
+    padding: 16px;
+  }
+
+  .inventory-management-page .inv-modal-actions {
+    padding: 14px 16px;
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 420px) {
+  .inventory-management-page .inv-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .inventory-management-page .inv-modal-actions .inv-btn {
+    flex: 1;
+  }
+}
